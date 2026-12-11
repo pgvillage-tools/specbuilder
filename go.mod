@@ -4,7 +4,7 @@ go 1.26.5
 
 require (
 	github.com/nikolalohinski/gonja/v2 v2.10.0
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	gopkg.in/yaml.v3 v3.0.1
 )
